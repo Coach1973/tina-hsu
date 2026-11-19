@@ -1,0 +1,63 @@
+{
+  "page": "許鳳翎 Tina 個人品牌網頁",
+  "total": 6,
+  "nature": "台中美髮品牌「剪刀手」執行長 Tina 的個人品牌頁，給貴賓、合作夥伴與扶輪社友看，想讓人感到溫暖、優雅、有人情味的美業職人。",
+  "style": "沙龍設計師手稿風的水彩＋細墨線時尚插畫，因為美髮設計師本來就用手繪造型稿構思髮型，淡彩水彩又帶出剪刀手「以手藝做公益」的人情溫度；真人過去的事一律用插畫呈現，不做假老照片。",
+  "palette": "奶油白 #F8F1E7、拿鐵棕 #C69C76、濃縮咖啡 #3A2820、玫瑰紅 #C4636B（只作點綴）",
+  "images": [
+    {
+      "id": "IMG-001",
+      "section": "生活事蹟｜1994 在豐原，一把剪刀起家",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "prompt": "Fashion-sketch watercolor illustration with fine sepia ink linework, like a hair stylist's design sketchbook page; soft translucent washes, airy cream paper texture; palette limited to cream (#F8F1E7), latte brown (#C69C76), deep espresso (#3A2820) with a single soft rose accent (#C4636B). A young Taiwanese couple in the early 1990s standing proudly in front of their small, newly opened neighborhood hair salon on a street in Fengyuan, Taichung; the man holds hair-cutting scissors and a comb, the woman beside him smiles holding an appointment book; through the glass storefront a single barber chair and a round mirror are visible; warm late-afternoon light, hopeful mood. No text, no letters, no numbers, no logos, no watermark.",
+      "note": "1994 年夫妻倆在豐原開出第一家剪刀手沙龍。"
+    },
+    {
+      "id": "IMG-002",
+      "section": "生活事蹟｜2010–2011 最痛的一課：向內找答案",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "prompt": "Fashion-sketch watercolor illustration with fine sepia ink linework, like a hair stylist's design sketchbook page; soft translucent washes, airy cream paper texture; palette limited to cream (#F8F1E7), latte brown (#C69C76), deep espresso (#3A2820) with a single soft rose accent (#C4636B). A quiet hair salon after closing time at night, a woman and a man sitting side by side on salon stools facing a tall arched mirror, empty styling stations around them, scissors and combs laid neatly on the counter, one warm lamp glowing, the first pale light of dawn beginning at the window; reflective but quietly hopeful mood. No text, no letters, no numbers, no logos, no watermark.",
+      "note": "學徒集體離職後，夫妻倆在打烊的店裡重新出發。"
+    },
+    {
+      "id": "IMG-003",
+      "section": "學經歷｜東海 EMBA",
+      "type": "概念",
+      "ratio": "4:5",
+      "reference": "無",
+      "prompt": "Fashion-sketch watercolor illustration with fine sepia ink linework, like a hair stylist's design sketchbook page; soft translucent washes, airy cream paper texture; palette limited to cream (#F8F1E7), latte brown (#C69C76), deep espresso (#3A2820) with a single soft rose accent (#C4636B). The Luce Memorial Chapel at Tunghai University in Taichung, its curved tiled roof rising like folded hands, framed by green lawn and tall trees; a graceful middle-aged woman in elegant business attire walking toward it carrying books, seen from behind at a distance; soft morning light, sense of lifelong learning. No text, no letters, no numbers, no logos, no watermark.",
+      "note": "東海大學路思義教堂與 EMBA 進修意象。"
+    },
+    {
+      "id": "IMG-004",
+      "section": "學經歷｜法國梵谷村藝術美學進修",
+      "type": "概念",
+      "ratio": "4:5",
+      "reference": "無",
+      "prompt": "Fashion-sketch watercolor illustration with fine sepia ink linework, like a hair stylist's design sketchbook page; soft translucent washes, airy cream paper texture; palette limited to cream (#F8F1E7), latte brown (#C69C76), deep espresso (#3A2820) with a single soft rose accent (#C4636B). A rural French village reminiscent of Auvers-sur-Oise with wheat and sunflower fields and an old stone church; a woman in a light trench coat seen from behind sketching flowing hairstyles and color swatches in a sketchbook outdoors; impressionistic brushwork blended with fine ink lines. No text, no letters, no numbers, no logos, no watermark.",
+      "note": "赴法國梵谷村進修藝術美學的意象。"
+    },
+    {
+      "id": "IMG-005",
+      "section": "公益足跡｜「捐發票換免費剪髮」",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "prompt": "Fashion-sketch watercolor illustration with fine sepia ink linework, like a hair stylist's design sketchbook page; soft translucent washes, airy cream paper texture; palette limited to cream (#F8F1E7), latte brown (#C69C76), deep espresso (#3A2820) with a single soft rose accent (#C4636B). Inside a warm neighborhood hair salon, an elderly man and a mother with a small child drop paper receipts into a clear donation box on the counter, while a stylist gives a free haircut to a smiling elderly woman in the chair; community warmth, gentle daylight. No text, no letters, no numbers, no logos, no watermark.",
+      "note": "剪刀手十多年的「捐發票換免費剪髮」公益活動。"
+    },
+    {
+      "id": "IMG-006",
+      "section": "生活事蹟｜2009 美髮也能幫人找工作",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "prompt": "Fashion-sketch watercolor illustration with fine sepia ink linework, like a hair stylist's design sketchbook page; soft translucent washes, airy cream paper texture; palette limited to cream (#F8F1E7), latte brown (#C69C76), deep espresso (#3A2820) with a single soft rose accent (#C4636B). A young job-seeker in a plain shirt sitting in a salon chair while a stylist finishes a neat, interview-ready haircut and a kind businesswoman adjusts his collar; his renewed confident expression reflected in an arched mirror; uplifting mood. No text, no letters, no numbers, no logos, no watermark.",
+      "note": "與就業服務站合作，為求職者整理形象。"
+    }
+  ]
+}
